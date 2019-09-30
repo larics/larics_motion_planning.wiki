@@ -20,41 +20,41 @@ path_planner:
     is_metric: <bool>
     value: <float>
   goal_bias:
-    is_used: true
-    value: 0.05
+    is_used: <bool>
+    value: <float>
   range:
-    is_used: true
-    value: 0.5
+    is_used: <bool>
+    value: <float>
   rewire_factor:
-    is_used: false
-    value: 1.1
+    is_used: <bool>
+    value: <float>
   delay_cc:
-    is_used: true
-    value: true
+    is_used: <bool>
+    value: <bool>
   tree_pruning: 
-    is_used: true
-    value: false
+    is_used: <bool>
+    value: <bool>
   prune_threshold:
-    is_used: true
-    value: 0.1
+    is_used: <bool>
+    value: <float>
   pruned_measure:
-    is_used: true
-    value: false
+    is_used: <bool>
+    value: <bool>
   k_nearest:
-    is_used: true
-    value: true
+    is_used: <bool>
+    value: <bool>
   solve_time:
-    is_incremental: true
-    time: 1.0
-    increment: 0.25
+    is_incremental: <bool>
+    time: <float>
+    increment: <float>
   path_simplifier:
     reduce_vertices:
-      is_used: true
-      max_steps: 0.25
-      max_empty_steps: 0
-      range_ratio: 0.33
-      use_as_fraction: true
+      is_used: <bool>
+      max_steps: <float>
+      max_empty_steps: <int>
+      range_ratio: <float>
+      use_as_fraction: <bool>
     smooth_b_spline:
-      is_used: true
-      max_steps: 5
+      is_used: <bool>
+      max_steps: <int>
 ```
