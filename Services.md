@@ -10,4 +10,4 @@ std_msgs/Float64MultiArray  state
 
 `state` is an array of all degrees of freedom of the robot. The service discretizes state of the robot and publishes points through Visualization module.
 
-![State](images/state.png)
+[[localhost:4567/images/state.png]]
