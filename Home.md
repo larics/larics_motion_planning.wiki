@@ -12,4 +12,6 @@ Overview:
   * **[Global Planner](GlobalPlanner)**
   * **[Map](Map)**
   * **[Path Planning](PathPlanning)**
+  * **[State Validity Checker](StateValidityChecker)**
   * **[Trajectory](Trajectory)**
+  * **[Visualization](Visualization)**
