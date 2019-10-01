@@ -33,12 +33,15 @@ state_validity_checker:
 
     checker_resolution:
       # Resolution of manipulator links sampling in cm.
-      manipulator: 0.01 
+      manipulator: <float>
       # Resolution of UAV body sampling in cm.
-      uav: 0.03
+      uav: <float>
 
+    # If the system has a tool it can be also included in the state validity checker
     tool:
-      use_tool: true
-      dimensions: [0.3453, 0.01, 0.01]
+      use_tool: <bool> # False if you don't want to include it
+      # Tool dimensions in all three axes
+      dimensions: [xt, yt, zt]
+      # Direction of the tool in end-effector coordinate system.
       direction: "x"
 ```
