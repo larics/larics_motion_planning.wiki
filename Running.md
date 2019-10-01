@@ -14,5 +14,7 @@ rosrun larics_motion_planning global_planner_node
 * `joint_trajectory` - Planned trajectory is optionally published to this topic. Type is [trajectory_msgs/JointTrajectory](http://docs.ros.org/melodic/api/trajectory_msgs/html/msg/JointTrajectory.html).
 
 ## Services
+Services are the only way to interface this node. `multi_dof_trajectory` service is the main interface point which can plan both path and trajectory in cluttered environment.
+
 * `visualize_state` - Visualizes state of the robot. The service is explained in detail [here](Services).
 * `multi_dof_trajectory` - Plans a path and trajectory through multiple waypoints. Ensures the trajectory is obstacle free or returns empty trajectory. The service is explained in detail [here](Services).
