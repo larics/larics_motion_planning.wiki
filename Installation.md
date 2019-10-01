@@ -26,7 +26,8 @@ Following dependencies have to be installed:
 
 ```
 sudo apt-get install ros-melodic-octomap-ros ros-melodic-octomap-ros ros-melodic-octomap \ 
-ros-melodic-octomap-server ros-melodic-octomap-rviz-plugins ros-melodic-ompl git ros-melodic-moveit ros-melodic-moveit-visual-tools
+ros-melodic-octomap-server ros-melodic-octomap-rviz-plugins ros-melodic-ompl git ros-melodic-moveit \
+ros-melodic-moveit-visual-tools ros-melodic-dynamixel-workbench-msgs
 ```
 
 ## Workspace packages
