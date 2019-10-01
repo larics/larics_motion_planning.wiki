@@ -10,10 +10,10 @@ Overview:
 
 * **[Services](Services)**
 * **[Modules](Modules)**
-  * **[Global Planner](GlobalPlanner)**
+  * **[Global Planner](Global-Planner)**
   * **[Map](Map)**
-  * **[Path Planning](PathPlanning)**
-  * **[State Validity Checker](StateValidityChecker)**
+  * **[Path Planning](Path-Planning)**
+  * **[State Validity Checker](State-Validity-Checker)**
   * **[Kinematics](Kinematics)**
   * **[Trajectory](Trajectory)**
   * **[Visualization](Visualization)**
