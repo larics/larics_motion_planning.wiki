@@ -13,5 +13,6 @@ Overview:
   * **[Map](Map)**
   * **[Path Planning](Path Planning)**
   * **[State Validity Checker](State Validity Checker)**
+  * **[Kinematics](Kinematics)**
   * **[Trajectory](Trajectory)**
   * **[Visualization](Visualization)**
