@@ -35,7 +35,7 @@ Additionally, you will need to install some packages into your workspace:
 
 ```
 git clone https://github.com/larics/aerial_manipulators.git
-git checkout devel
+git checkout eb88be48365dcf292220cf224b9f9089222c9b99
 
 git clone https://github.com/larics/topp_ros.git
 
