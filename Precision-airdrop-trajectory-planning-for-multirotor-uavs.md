@@ -134,7 +134,7 @@ custom_psi_params: [0]"
 
 
 
-###<a name="Camellia_city"></a> Camellia city
+### <a name="Camellia_city"></a> Camellia city
 **Start the appropriate launch for the planner:**
 ```bash
 roslaunch larics_motion_planning camellia_city_parabolic_airdrop.launch
@@ -232,3 +232,12 @@ custom_parabola_params: [0]
 use_custom_psi_params: true
 custom_psi_params: [180, 1, 180]"
 ```
+
+
+[//]: # (Running the visualization for NEO trajectories. This will not show on preview.
+rosbag play -i neo_obstacle_avoidance_trajectories.bag
+rosrun larics_motion_planning visualize_joint_trajectory_as_marker_array.py __ns:=euroc3
+rosrun larics_motion_planning te_rviz_setting.py __ns:=euroc3
+rosrun tf static_transform_publisher 0 0 0 0 0 0 world map 10
+rosrun octomap_serv octomap_server_node borongaj_tent_neo_parabolic_airdrop_no_walls2.binvox.bt _frame_id:=world __ns:=euroc3
+rviz sa neo_parabolic_airdrop.rviz configom)
