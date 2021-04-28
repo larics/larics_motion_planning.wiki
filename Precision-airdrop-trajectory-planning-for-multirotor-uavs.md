@@ -1,7 +1,7 @@
 # Precision Airdrop Trajectory Planning for Multirotor Unmanned Aerial Vehicles
 
 ## About paper
-This paper is submitted for review to the [Robotics and Autonomous Systems](https://www.journals.elsevier.com/robotics-and-autonomous-systems) journal. Videos demonstrating the work done in this paper can be found on our YouTube channel in [**this playlist**](https://www.youtube.com/playlist?list=PLC0C6uwoEQ8YADPAL1_J4S-CawI8MuwzT).
+This paper is submitted for review to the [Journal of Intelligent & Robotic Systems](https://www.springer.com/journal/10846). Videos demonstrating the work done in this paper can be found on our YouTube channel in [**this playlist**](https://www.youtube.com/playlist?list=PLC0C6uwoEQ8YADPAL1_J4S-CawI8MuwzT).
 
 ## Table of contents
 
