@@ -17,3 +17,5 @@ Overview:
   * **[Kinematics](Kinematics)**
   * **[Trajectory](Trajectory)**
   * **[Visualization](Visualization)**
+* **[Papers](Papers)**
+  * [Exploiting Null Space in Aerial Manipulation through Model In The Loop Motion Planning](Exploiting-Null-Space-in-Aerial-Manipulation-through-Model-In-The-Loop-Motion-Planning)
