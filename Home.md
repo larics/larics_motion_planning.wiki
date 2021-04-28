@@ -19,4 +19,4 @@ Overview:
   * **[Visualization](Visualization)**
 * **[Papers](Papers)**
   * [Exploiting Null Space in Aerial Manipulation through Model In The Loop Motion Planning](Exploiting-Null-Space-in-Aerial-Manipulation-through-Model-In-The-Loop-Motion-Planning)
-  * [Precision Airdrop Trajectory Planning for Multirotor Unmanned Aerial Vehicles](Precision airdrop trajectory planning for multirotor uavs)
+  * [Precision Airdrop Trajectory Planning for Multirotor Unmanned Aerial Vehicles](Precision-airdrop-trajectory-planning-for-multirotor-uavs)
