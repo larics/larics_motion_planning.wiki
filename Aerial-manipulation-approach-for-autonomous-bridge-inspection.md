@@ -14,12 +14,12 @@ This paper will be submitted to publication in several days.
 ## <a name="Prerequisites"></a> Prerequisites
 This demo has been done on the [Linux Ubuntu 18.04](https://releases.ubuntu.com/18.04/) with [ROS Melodic](http://wiki.ros.org/melodic) installed. As such, it depends on several ROS repositories:
 
-1. [larics motion planning](https://github.com/larics/larics_motion_planning) on commit `fd57705004e41792c6efdd43574074325271d5ad`
-2. [aerial manipulators](https://github.com/larics/aerial_manipulators/tree/devel) on commit `d78e8cc6e4c573403c5e06b336048b7dc17a8d7e`
-3. [larics gazebo worlds](https://github.com/larics/larics_gazebo_worlds) on commit `b69e584b975e6af1719aee53fb5f5e0fbfd0963b`
-4. [mmuav gazebo](https://github.com/larics/mmuav_gazebo) on commit `216102caf169021f13008bdcd5a3ca3b87c6e6a0`
-5. [rotors simulator](https://github.com/larics/rotors_simulator/tree/larics_melodic_master) on commit `2c990b01ec653983531047534bfc923f2cf8974d`
-6. [impedance control](https://github.com/suiauthon/impedance_control) on commit `d2e6d6006db608201002ef8f9b97f2af7a6d0103`
+1. [larics motion planning](https://github.com/larics/larics_motion_planning) `git checkout bride_simulation_paper`
+2. [aerial manipulators](https://github.com/larics/aerial_manipulators/tree/devel) `git checkout bride_simulation_paper`
+3. [larics gazebo worlds](https://github.com/larics/larics_gazebo_worlds) `git checkout bride_simulation_paper`
+4. [mmuav gazebo](https://github.com/larics/mmuav_gazebo) on commit `git checkout bride_simulation_paper`
+5. [rotors simulator](https://github.com/larics/rotors_simulator/tree/larics_melodic_master) `git checkout bride_simulation_paper`
+6. [impedance control](https://github.com/suiauthon/impedance_control) `git checkout bride_simulation_paper`
 
 Each of these repositories can be cloned and checked out to specific commit with:
 ``` bash
