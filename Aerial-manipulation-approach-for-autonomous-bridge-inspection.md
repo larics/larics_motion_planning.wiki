@@ -9,6 +9,7 @@ This paper will be submitted to publication in several days.
   * [Optional installation (**HIGHLY RECOMMENDED**)](#Optional_installation)
 - [Simulation examples](#Simulation_examples)
   * [Inclined plane contact](#Inclined_plane_contact)
+  * [Plane perpendicular to the ground](#Straight_plane_contact)
 
 ## <a name="Prerequisites"></a> Prerequisites
 This demo has been done on the [Linux Ubuntu 18.04](https://releases.ubuntu.com/18.04/) with [ROS Melodic](http://wiki.ros.org/melodic) installed. As such, it depends on several ROS repositories:
@@ -88,12 +89,11 @@ rostopic pub -1 /uav/reference_tracker/set_current_trajectory_point trajectory_m
           effort: [0]
           time_from_start: {secs: 0, nsecs: 0}"
 ```
-
 </details>
+
 
 <details>
 <summary> To move the UAV paste this service call to terminal. <b>The terminal with </b> <code>arducopter_wp_manipulator_3rx.launch</code> <b>will wait for keypress to send the final trajectory</b> </summary>
-
 
 ```bash
 rosservice call /uav/model_correction_trajectory "waypoints:
@@ -133,3 +133,44 @@ publish_trajectory: true
 plan_path: false
 plan_trajectory: true"
 ```
+</details>
+
+
+### <a name="Straight_plane_contact"></a> Plane perpendicular to the ground
+<details>
+<summary> Use this service call to run the example. <b>The terminal with </b> <code>arducopter_wp_manipulator_3rx.launch</code> <b>will wait for keypress to send the final trajectory</b> </summary>
+
+```bash
+rosservice call /uav/model_correction_trajectory "waypoints:
+  header:
+    seq: 0
+    stamp: {secs: 0, nsecs: 0}
+    frame_id: ''
+  joint_names: ['']
+  points:
+  - positions: [1.37, 2.2, 2.0, 0.0, 0.0, 0.0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+    velocities: [0]
+    accelerations: [0]
+    effort: [0]
+    time_from_start: {secs: 0, nsecs: 0}
+  - positions: [6, 0, 3.14571, 0.0, 0.0, 3.14159, -0.443, 0.907, -0.463, 0, 0, 0, 0, 0, 0, 1]
+    velocities: [0]
+    accelerations: [0]
+    effort: [0]
+    time_from_start: {secs: 0, nsecs: 0}
+  - positions: [4, 0, 3.14571, 0.0, 0.0, 3.14159, -0.443, 0.907, -0.463, 0, 0, 0, 0, 0, 0, 1]
+    velocities: [0]
+    accelerations: [0]
+    effort: [0]
+    time_from_start: {secs: 0, nsecs: 0}
+  - positions: [3.405, 0, 3.14571, 0.0, 0.0, 3.14159, -0.443, 0.907, -0.463, -0.5, 0, 0, 0, 0, 0, 1.0]
+    velocities: [0]
+    accelerations: [0]
+    effort: [0]
+    time_from_start: {secs: 0, nsecs: 0}
+publish_path: false
+publish_trajectory: true
+plan_path: false
+plan_trajectory: true"
+```
+</details>
