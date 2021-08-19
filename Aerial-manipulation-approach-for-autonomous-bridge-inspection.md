@@ -14,12 +14,12 @@ This paper will be submitted to publication in several days.
 ## <a name="Prerequisites"></a> Prerequisites
 This demo has been done on the [Linux Ubuntu 18.04](https://releases.ubuntu.com/18.04/) with [ROS Melodic](http://wiki.ros.org/melodic) installed. As such, it depends on several ROS repositories:
 
-1. [larics motion planning](https://github.com/larics/larics_motion_planning) `git checkout bride_simulation_paper`
-2. [aerial manipulators](https://github.com/larics/aerial_manipulators/tree/devel) `git checkout bride_simulation_paper`
-3. [larics gazebo worlds](https://github.com/larics/larics_gazebo_worlds) `git checkout bride_simulation_paper`
-4. [mmuav gazebo](https://github.com/larics/mmuav_gazebo) on commit `git checkout bride_simulation_paper`
-5. [rotors simulator](https://github.com/larics/rotors_simulator/tree/larics_melodic_master) `git checkout bride_simulation_paper`
-6. [impedance control](https://github.com/suiauthon/impedance_control) `git checkout bride_simulation_paper`
+1. [larics motion planning](https://github.com/larics/larics_motion_planning) `git checkout bridge_simulation_paper`
+2. [aerial manipulators](https://github.com/larics/aerial_manipulators/tree/devel) `git checkout bridge_simulation_paper`
+3. [larics gazebo worlds](https://github.com/larics/larics_gazebo_worlds) `git checkout bridge_simulation_paper`
+4. [mmuav gazebo](https://github.com/larics/mmuav_gazebo) on commit `git checkout bridge_simulation_paper`
+5. [rotors simulator](https://github.com/larics/rotors_simulator/tree/larics_melodic_master) `git checkout bridge_simulation_paper`
+6. [impedance control](https://github.com/suiauthon/impedance_control) `git checkout bridge_simulation_paper`
 
 Each of these repositories can be cloned and checked out to specific commit with:
 ``` bash
