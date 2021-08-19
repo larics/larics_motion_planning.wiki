@@ -6,30 +6,85 @@ This paper is submitted for review to the [Journal of Intelligent & Robotic Syst
 ## Table of contents
 
 - [Prerequisites](#Prerequisites)
-- [Simulation examples](#Simulation_examples)
+  * [Optional installation (**HIGHLY RECOMMENDED**)](#Optional_installation)
+- [Running simulation](#Running_simulation)
   * [Airdrop in empty world](#Airdrop_in_empty_world)
   * [Airdrop into a bucket](#Airdrop_into_a_bucket)
   * [Camellia city](#Camellia_city)
   * [Office environment](#Office_environment)
 
 ## <a name="Prerequisites"></a> Prerequisites
-This demo has been done on the [Linux Ubuntu 18.04](https://releases.ubuntu.com/18.04/) with [ROS Melodic](http://wiki.ros.org/melodic) installed. As such, it depends on several ROS repositories:
+This demo has been done on the [Linux Ubuntu 18.04](https://releases.ubuntu.com/18.04/) with [ROS Melodic](http://wiki.ros.org/melodic) installed. As such, it depends on several ROS repositories, accessible through tags:
 
-1. [larics motion planning](https://github.com/larics/larics_motion_planning) on commit `1557de3ab748cb0f4de11cf04120ad771966b2d7`
-2. [aerial manipulators](https://github.com/larics/aerial_manipulators/tree/devel) on commit `eb88be48365dcf292220cf224b9f9089222c9b99`
-3. [larics gazebo worlds](https://github.com/larics/larics_gazebo_worlds) on commit `2190971182ceb66acf9c0646c4870c4287d6dd3e`
-4. [mmuav gazebo](https://github.com/larics/mmuav_gazebo) on commit `e32072b16e7504dcf4b68810691b00dcdee17e4f`
-5. [rotors simulator](https://github.com/larics/rotors_simulator/tree/larics_melodic_master) on commit `2c990b01ec653983531047534bfc923f2cf8974d`
-6. [storm gazebo ros magnet](https://github.com/larics/storm_gazebo_ros_magnet/tree/melodic_electromagnet_dev) on commit `a90add95a5408aef8175ecd7f9f2155407100048`
+1. [larics motion planning](https://github.com/larics/larics_motion_planning) `git checkout parabolic_airdrop_jint_2021`
+2. [aerial manipulators](https://github.com/larics/aerial_manipulators/tree/devel) `git checkout parabolic_airdrop_jint_2021`
+3. [impedance control](https://github.com/suiauthon/impedance_control) `git checkout parabolic_airdrop_jint_2021`
+4. [larics gazebo worlds](https://github.com/larics/larics_gazebo_worlds) `git checkout parabolic_airdrop_jint_2021`
+5. [mmuav gazebo](https://github.com/larics/mmuav_gazebo) `git checkout parabolic_airdrop_jint_2021`
+6. [rotors simulator](https://github.com/larics/rotors_simulator/tree/larics_melodic_master) `git checkout parabolic_airdrop_jint_2021`
+7. [storm gazebo ros magnet](https://github.com/larics/storm_gazebo_ros_magnet/tree/melodic_electromagnet_dev) `git checkout parabolic_airdrop_jint_2021`
 
 Each of these repositories can be cloned and checked out to specific commit with:
 ``` bash
 git clone repository_name
 cd repository_name
-git checkout commit
+git checkout parabolic_airdrop_jint_2021
 ```
 
+### <a name="Optional_installation"></a> Optional installation (**HIGHLY RECOMMENDED**)
+Running the code will require starting a lot of launch files and nodes. One workaround is using the [tmuxinator](https://github.com/tmuxinator/tmuxinator) terminal addon. 
 
+Start by installing the tmux and tmuxinator:
+```bash
+sudo apt install tmux tmuxinator
+```
+
+Next, you can clone the (uav_ros_stack)(https://github.com/lmark1/uav_ros_stack) repository. It contains several git submodules that are not required. The important part are few shell scripts assumed by the tmuxinator config files. Simply run:
+```bash
+git clone https://github.com/lmark1/uav_ros_stack
+source ~/catkin_ws/src/uav_ros_stack/installation/dependencies/tmux/install.sh
+echo "source ~/catkin_ws/src/uav_ros_stack/miscellaneous/shell_additions/shell_scripts.sh" >> ~/.bashrc
+```
+That's it. To navigate panels use **Shift+arrows** and to change terminal within a panel use **Ctrl+B** and afterwards press an arrow.
+
+
+
+## <a name="Running_simulation"></a> Running simulation
+After tmuxinator scripts are installed, running the simulation is fairly simple. First, you have to position yourself into the folder with the tmuxinator configuration file:
+
+```bash
+roscd larics_motion_planning/startup/parabolic_airdrop_paper/
+```
+
+Afterwards, you can run the simulation examples. On the ```multiple_executions``` tab you can start the repeatability analysis. Config files can be changed, and relevant config files are outlined in their respective sections.
+
+### <a name="Airdrop_in_empty_world"></a> Airdrop in empty world
+```bash
+tmuxinator start -p airdrop_sim.yml airdrop_type=empty
+```
+Repeatability config files are in the ```config/airdrop_configs/repeatability_separated/``` folder. There are 15 files with various parabola configurations.
+
+### <a name="Airdrop_into_a_bucket"></a> Airdrop into a bucket
+```bash
+tmuxinator start -p airdrop_sim.yml airdrop_type=bucket
+```
+
+### <a name="Camellia_city"></a> Camellia city
+```bash
+tmuxinator start -p airdrop_sim.yml airdrop_type=camellia
+```
+Repeatability config files are in the ```config/airdrop_configs/``` folder. The config file used for the repeatability analysis is ```camellia_city_building.csv```.
+
+### <a name="Office_environment"></a> Office environment
+```bash
+tmuxinator start -p airdrop_sim.yml airdrop_type=office
+```
+Repeatability config files are in the ```config/airdrop_configs/office_rooms_separated/``` folder. There are 6 config files, one for each room. 
+
+Repeatability config file for the bucket in the room 3 are in the ```config/airdrop_configs/``` folder. The name of the file is ```office_bucket.csv```.
+
+<details>
+<summary> Old way to run the simulations is collapsed here. </summary>
 
 ## <a name="Simulation_examples"></a> Simulation examples
 All simulation examples require the following:
@@ -232,6 +287,7 @@ custom_parabola_params: [0]
 use_custom_psi_params: true
 custom_psi_params: [180, 1, 180]"
 ```
+</details>
 
 
 [//]: # (Running the visualization for NEO trajectories. This will not show on preview.
