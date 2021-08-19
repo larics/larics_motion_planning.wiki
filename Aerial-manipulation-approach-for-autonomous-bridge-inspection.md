@@ -25,7 +25,7 @@ Each of these repositories can be cloned and checked out to specific commit with
 ``` bash
 git clone repository_name
 cd repository_name
-git checkout commit
+git checkout bridge_simulation_paper
 ```
 
 ### <a name="Optional_installation"></a> Optional installation (**HIGHLY RECOMMENDED**)
