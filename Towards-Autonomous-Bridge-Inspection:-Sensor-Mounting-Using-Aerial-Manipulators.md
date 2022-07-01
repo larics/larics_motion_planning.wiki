@@ -1,7 +1,24 @@
 # Bridge inspection paper
 
 ## About paper
-This paper will be submitted to publication in several days.
+This paper has been published in [MDPI Applied Sciences](https://www.mdpi.com/journal/applsci) journal and can be accessed [here](https://www.mdpi.com/2076-3417/11/18/8279).
+
+Bibtex citation
+```
+
+@Article{app11188279,
+AUTHOR = {Ivanovic, Antun and Markovic, Lovro and Car, Marko and Duvnjak, Ivan and Orsag, Matko},
+TITLE = {Towards Autonomous Bridge Inspection: Sensor Mounting Using Aerial Manipulators},
+JOURNAL = {Applied Sciences},
+VOLUME = {11},
+YEAR = {2021},
+NUMBER = {18},
+ARTICLE-NUMBER = {8279},
+URL = {https://www.mdpi.com/2076-3417/11/18/8279},
+ISSN = {2076-3417},
+DOI = {10.3390/app11188279}
+}
+```
 
 ## Table of contents
 
