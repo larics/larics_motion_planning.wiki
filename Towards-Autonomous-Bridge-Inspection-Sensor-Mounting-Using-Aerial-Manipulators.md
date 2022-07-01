@@ -1,4 +1,4 @@
-# Bridge inspection paper
+# Towards Autonomous Bridge Inspection: Sensor Mounting Using Aerial Manipulators
 
 ## About paper
 This paper has been published in [MDPI Applied Sciences](https://www.mdpi.com/journal/applsci) journal and can be accessed [here](https://www.mdpi.com/2076-3417/11/18/8279).
