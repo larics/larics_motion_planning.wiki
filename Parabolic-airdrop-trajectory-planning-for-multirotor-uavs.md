@@ -1,7 +1,20 @@
-# Precision Airdrop Trajectory Planning for Multirotor Unmanned Aerial Vehicles
+# Parabolic Airdrop Trajectory Planning for Multirotor Unmanned Aerial Vehicles
 
 ## About paper
 This paper is published in the [IEEE Access](https://ieeexplore.ieee.org/document/9748132). Videos demonstrating the work done in this paper can be found on our YouTube channel in [**this playlist**](https://www.youtube.com/playlist?list=PLC0C6uwoEQ8YADPAL1_J4S-CawI8MuwzT).
+
+Bibtex citation
+```
+@ARTICLE{9748132,
+  author={Ivanovic, Antun and Orsag, Matko},
+  journal={IEEE Access}, 
+  title={Parabolic Airdrop Trajectory Planning for Multirotor Unmanned Aerial Vehicles}, 
+  year={2022},
+  volume={10},
+  number={},
+  pages={36907-36923},
+  doi={10.1109/ACCESS.2022.3164434}}
+```
 
 ## Table of contents
 
